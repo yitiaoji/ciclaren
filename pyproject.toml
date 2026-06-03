@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cidaren"
+version = "0.1.0"
+description = "词达人 - Chinese Wordle game & English vocabulary learning CLI tool"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "colorama>=0.4.6",
+]
+
+[project.scripts]
+cidaren = "cidaren.cli:main"
+
+[tool.setuptools.package-data]
+cidaren = ["data/*.json"]
